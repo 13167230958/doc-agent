@@ -1,0 +1,33 @@
+llm:
+  # OpenAI兼容API地址（支持任意兼容OpenAI格式的大模型服务，如 OpenAI / DeepSeek / 魔搭 / 智谱 / Ollama 等）
+  base_url: "https://api.openai.com/v1"
+  # API密钥（推荐通过环境变量 DOC_AGENT_API_KEY 设置，不要把真实Key提交到仓库）
+  api_key: ""
+  # 模型名称
+  model: "gpt-4o-mini"
+  # 生成温度 (0.0-2.0)
+  temperature: 0.7
+  # 最大输出token数
+  max_tokens: 4096
+
+search:
+  # 是否默认开启联网搜索（DuckDuckGo）
+  enabled: false
+  # 搜索结果数量
+  max_results: 5
+
+output:
+  # 文档输出目录
+  directory: "./output"
+
+logging:
+  # 控制台日志级别: DEBUG / INFO / WARNING / ERROR
+  level: "INFO"
+  # 文件日志级别
+  file_level: "DEBUG"
+  # 日志目录
+  log_dir: "./logs"
+  # 单个日志文件最大大小(MB)
+  max_file_size_mb: 10
+  # 保留历史日志文件数量
+  backup_count: 60
